@@ -1,6 +1,90 @@
 {
-"updated": "2026-12-18T05:00:20Z",
+"updated": "2026-12-19T04:53:17Z",
 "days": [
+{
+"date": "2026-12-19",
+"count": 13,
+"titles": [
+[
+"the-conversation-data-center-burdens-disproportionately-fall-on-communities-of-c",
+"Data center burdens disproportionately fall on communities of color",
+"world",
+"B1"
+],
+[
+"global-voices-digital-repression-in-latin-america-you-don-t-need-to-arrest-every",
+"Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
+"world",
+"B1"
+],
+[
+"global-voices-resisting-data-centers-a-shared-narrative-among-community-organize",
+"Resisting data centers: A shared narrative among community organizers",
+"world",
+"B2"
+],
+[
+"wikipedia-in-the-news-gansu",
+"Gansu",
+"world",
+"C1"
+],
+[
+"the-conversation-2026-was-a-landmark-year-for-nasa-s-return-to-the-moon-5-essent",
+"2026 was a landmark year for NASA’s return to the Moon – 5 essential reads on why",
+"tech",
+"B2"
+],
+[
+"the-conversation-a-dizzying-year-for-space-8-essential-reads-on-space-exploratio",
+"A dizzying year for space – 8 essential reads on space exploration in 2026",
+"tech",
+"B2"
+],
+[
+"nasa-nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+"NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+"tech",
+"B2"
+],
+[
+"the-conversation-forget-the-odyssey-follow-the-true-story-of-10-000-greek-mercen",
+"Forget the Odyssey – follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia",
+"history",
+"B2"
+],
+[
+"wikipedia-on-this-day-assassination-of-andrei-karlov",
+"Assassination of Andrei Karlov",
+"history",
+"B2"
+],
+[
+"wikipedia-on-this-day-december-1964-south-vietnamese-coup",
+"December 1964 South Vietnamese coup",
+"history",
+"C1"
+],
+[
+"nasa-tilt-wing-test-rig-test-1-twtr1-performance-data",
+"Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+"science",
+"C1"
+],
+[
+"the-conversation-streaming-platforms-like-tidal-have-implemented-ai-music-bans-e",
+"Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
+"featured",
+"B1"
+],
+[
+"wikipedia-featured-article-martinique-macaw",
+"Martinique macaw",
+"featured",
+"C1"
+]
+]
+},
 {
 "date": "2026-12-18",
 "count": 13,
