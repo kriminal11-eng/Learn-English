@@ -1,6 +1,48 @@
 {
-"updated": "2026-12-26T11:01:43Z",
+"updated": "2026-12-27T11:13:02Z",
 "days": [
+{
+"date": "2026-12-27",
+"count": 6,
+"titles": [
+[
+"global-voices-ai-race-and-a-new-alternative-for-democracy-a-serbian-story",
+"AI race and a new alternative for democracy: A Serbian story",
+"world",
+"B1"
+],
+[
+"wikipedia-on-this-day-1939-erzincan-earthquake",
+"1939 Erzincan earthquake",
+"history",
+"B1"
+],
+[
+"the-conversation-the-history-of-eating-humble-pie-nothing-got-thrown-away-after-",
+"The history of eating humble pie: nothing got thrown away after a medieval Christmas feast",
+"history",
+"B2"
+],
+[
+"wikipedia-on-this-day-2009-iranian-presidential-election-protests",
+"2009 Iranian presidential election protests",
+"history",
+"C1"
+],
+[
+"nasa-nasa-s-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+"NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+"science",
+"C1"
+],
+[
+"wikipedia-featured-article-deadalive",
+"Deadalive",
+"featured",
+"C1"
+]
+]
+},
 {
 "date": "2026-12-26",
 "count": 7,
