@@ -1,6 +1,72 @@
 {
-"updated": "2026-12-31T12:24:45Z",
+"updated": "2027-01-01T12:53:28Z",
 "days": [
+{
+"date": "2027-01-01",
+"count": 10,
+"titles": [
+[
+"wikipedia-in-the-news-2026-yaound-crowd-crush",
+"2026 Yaoundé crowd crush",
+"world",
+"B1"
+],
+[
+"global-voices-women-in-north-macedonia-demand-justice-as-femicides-expose-instit",
+"Women in North Macedonia demand justice as femicides expose institutional failures",
+"world",
+"B2"
+],
+[
+"wikipedia-in-the-news-2026-christmas-and-holiday-season-nigeria-crowd-crushes",
+"2026 Christmas and holiday season Nigeria crowd crushes",
+"world",
+"B2"
+],
+[
+"global-voices-preserving-the-past-shaping-the-future-narendra-raj-prasai-s-journ",
+"Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
+"world",
+"B2"
+],
+[
+"wikipedia-in-the-news-kinshasa",
+"Kinshasa",
+"world",
+"C1"
+],
+[
+"wikipedia-on-this-day-general-agreement-on-tariffs-and-trade",
+"General Agreement on Tariffs and Trade",
+"history",
+"B2"
+],
+[
+"wikipedia-on-this-day-malmedy-massacre",
+"Malmedy massacre",
+"history",
+"C1"
+],
+[
+"nasa-2027-and-still-counting",
+"2027 and Still Counting",
+"science",
+"B2"
+],
+[
+"wikipedia-featured-article-york-park",
+"York Park",
+"featured",
+"B1"
+],
+[
+"the-conversation-the-medium-is-the-monster-how-the-video-tape-became-a-trope-of-",
+"The medium is the monster: how the video tape became a trope of the horror genre",
+"featured",
+"B2"
+]
+]
+},
 {
 "date": "2026-12-31",
 "count": 11,
